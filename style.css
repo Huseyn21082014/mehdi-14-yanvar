@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#sec1{
+    background-image: url(/img/bg_1\ \(1\).jpg);
+    width: 100%;
+    height: 800px;
+}
+.go{
+    background-color: rgb(64, 255, 64);
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+.edit{
+    color: yellow;
+    font-family: fantasy;
+}
+.file{
+    color: white;
+    font-size: 60px;
+    
+
+}
+.run{
+    color: white;
+
+}
+.div1{
+    width: 60%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: start;
+    gap: 5px;
+    margin-left: 270px;
+}
+.div2{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: 300px;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+   
+}
+.img1{
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+}
+#sec2{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 400px;
+    background-color: rgb(205, 205, 205);
+    align-items: center;
+}
+.overlay{
+    width: 70%;
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.selecton{
+      display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: 300px;
+    background-color: white;
+    justify-content: center;
+    text-align: start;
+    gap: 20px;
+}
+.style{
+    width: 100px;
+    height: 50px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+
+}
+.css{
+    color: green;
+}
+.body{
+    width: 300px;
+    height: 500px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+    border-radius: 5px;
+}
+.head{
+    width: 100%;
+    border-radius: 5px;
+
+}
+.wiew{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+.link{
+    display: flex;
+    justify-content: space-around;
+}
+
+   
+
+
